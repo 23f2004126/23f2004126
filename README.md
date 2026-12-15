@@ -108,6 +108,7 @@
   <img src="https://img.shields.io/badge/SQL%20Intermediate%20%E2%80%93%20HackerRank-FFDEE9?style=for-the-badge&logo=hackerrank&logoColor=00EA64"/>
   <img src="https://img.shields.io/badge/Product%20Management%20%E2%80%93%20Forage-FFDEE9?style=for-the-badge&logo=readme&logoColor=000000"/>
 </p>
+
 ---
 
 ### 🛠 Tools
